@@ -1,0 +1,21 @@
+aws_region  = "us-east-1"
+bucket_name = "replace-with-a-globally-unique-degems-bucket-name"
+environment = "dev"
+
+# This IAM role must already exist and must be assumed by the backend runtime.
+backend_upload_role_name = "degems-backend-runtime-role"
+
+# Optional: use only if a separate worker/runtime role handles deletion.
+backend_delete_role_name = null
+
+# Replace with the exact admin frontend origin(s). Do not use "*".
+allowed_origins = [
+  "http://localhost:3000"
+]
+
+# Copy the exact full object key displayed by ImageKit after selecting
+# IAM Role authentication. Keep null until you have that exact key.
+imagekit_ownership_proof_key = null
+
+# Keep false, especially in production.
+force_destroy = false
