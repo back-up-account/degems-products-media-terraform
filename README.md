@@ -1,0 +1,1 @@
+# degems-products-media-terraform
